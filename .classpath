@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-api-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-java-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-chrome-driver-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-remote-driver-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-chromium-driver-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-http-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-json-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-manager-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-os-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-support-4.31.0.jar"/>
+	<classpathentry kind="lib" path="C:/Users/rajit/Downloads/selenium-java-4.31.0/selenium-devtools-v135-4.31.0.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
